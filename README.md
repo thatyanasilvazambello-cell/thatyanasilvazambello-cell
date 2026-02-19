@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Larissa Kich
+# 👩🏻‍💻 Thatyana Silva Zambello
 
 **`Desenvolvedora FullStack`**
 
