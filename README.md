@@ -2,7 +2,7 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Thatyana Silva Zambello, tenho 22 anos e sou natural de São Paulo. Concluí o ensino médio no 15 de Novembro. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Anhembi Morumbi. Sou apaixonada por tecnologia e busco sempre me aprimorar na área. 
+Me chamo Thatyana Silva Zambello, tenho 22 anos e sou natural de São Paulo. Atualmente me graduei em Análise e Desenvolvimento de Sistemas na Anhembi Morumbi. Sou apaixonada por tecnologia e busco sempre me aprimorar na área. 
 
 
 </p>
