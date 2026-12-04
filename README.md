@@ -2,8 +2,27 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Thatyana Silva Zambello, tenho 22 anos e sou natural de São Paulo. Atualmente me graduei em Análise e Desenvolvimento de Sistemas na Anhembi Morumbi. Sou apaixonada por tecnologia e busco sempre me aprimorar na área. 
+Hi, I'm Thatyana 👋
+Operations & Automation Analyst focused on AI workflows, process automation and technical documentation.
 
+I map how a business really runs, find where AI and automation can save time, and turn that into prioritized, documented and testable solutions. I work in e-commerce operations and use Claude every day to automate processes.
+
+🔧 What I work with
+AI & automation: Claude (Projects, prompt design, reusable assistants), n8n (solution design), APIs & webhooks
+Data: Python (Pandas, Matplotlib), SQL, Excel (Power Query), Power BI
+Operations: marketplaces (Mercado Livre, Shopee, Amazon), stock and order data
+Documentation: SOPs, process maps, roadmaps, test plans, user tutorials
+📂 Featured projects
+Project	What it shows
+Business Process Audit & Automation Roadmap	Process discovery, prioritization matrix, API feasibility research, n8n + Claude target architecture, phased roadmap
+AI Prompt Library for Teams	Reusable Claude prompts with guardrails, human review, an SOP and a test plan
+More automation projects in progress.
+
+🎓 Background
+B.Tech. in Systems Analysis and Development (Anhembi Morumbi University) · Technical support and e-commerce operations experience
+
+📫 Contact
+LinkedIn · Piracicaba, Brazil · Open to remote roles
 
 </p>
 
